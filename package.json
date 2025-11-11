@@ -1,0 +1,21 @@
+{
+  "name": "@therookiexe/dropdown-menu-module",
+  "version": "1.0.0",
+  "description": "A simple, lightweight, and modern dropdown menu component in vanilla JavaScript.",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheRookiexe/Dropdown-menu-module.git"
+  },
+  "keywords": ["dropdown", "menu", "component", "javascript", "vanilla-js", "ui"],
+  "author": "TheRookiexe",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/TheRookiexe/Dropdown-menu-module/issues"
+  },
+  "homepage": "https://github.com/TheRookiexe/Dropdown-menu-module#readme"
+}
