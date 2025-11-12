@@ -1,4 +1,4 @@
-function dropdownMenu(buttonText, items = []) {
+export default function dropdownMenu(buttonText, items = []) {
     const container = document.createElement('div');
     container.classList.add('dropdown');
 
